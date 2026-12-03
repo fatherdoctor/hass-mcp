@@ -15,6 +15,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 - Restore standard and detailed entity resources and report service call failures
   with `success: false` and the error message.
+- Entity search finds "kitchen ceiling light" when the entity is named
+  "Kitchen Ceiling": a query with no match is retried without a trailing
+  device-kind word (light, lamp, switch, fan, ...), limited to that domain.
 
 ## [0.6.2] - 2026-11-20
 
